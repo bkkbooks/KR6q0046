@@ -1,0 +1,110 @@
+canonical_identifier: bkk:krp/KR6q0046/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0046/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 山菴雜錄
+  identifiers:
+    krp: KR6q0046
+    cbeta: X87n1616
+    cbeta_old_id: X87n1616
+    authorityid: CA0002891
+    json_key: X1616
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X87/X87n1616.xml
+    old_id: X87n1616
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0046_000-X.yaml, hash: 'sha256:820711f5b366395d934056c78d3cacf5ac3a948803ae4795101d9ea71960a38d'}
+  - {seq: 1, filename: KR6q0046_001-X.yaml, hash: 'sha256:7fc4e9cc0794042f41435995d7e6610cf8140f0a4dfd87f19f078bceb7cf6977'}
+  - {seq: 2, filename: KR6q0046_002-X.yaml, hash: 'sha256:fef9722d44dfff36626ebc40bcb032a20b1f51fa44812036b969dfb1e05927ef'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0046_000-X.markers.yaml, hash: 'sha256:e4e3fcea451c58bd32095d289311411ae3896402186b47019dede576ef1bdc0b'}
+  - {seq: 1, role: markers, filename: assets/KR6q0046_001-X.markers.yaml, hash: 'sha256:6c66011274d339aa2b47c31d013d9feaf6144888e41438942109e57698c4cfc2'}
+  - {seq: 2, role: markers, filename: assets/KR6q0046_002-X.markers.yaml, hash: 'sha256:b1240d5b3d9a016527faa18ceaa967ace6c2e2fb6153b7ab37c75d1331c6d603'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0046_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1616-A 山菴雜錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0046_X_000-mulu-2
+    span:
+    - front
+    - 392
+    - 392
+  label: No. 1616-B
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0046_X_000-mulu-3
+    span:
+    - front
+    - 915
+    - 915
+  label: No. 1616-C
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0046_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 13327
+  label: 山菴雜錄卷之上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0046_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 14226
+  label: 山菴雜錄卷之下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0046_X_002-mulu-1
+    span:
+    - body
+    - 13672
+    - 13672
+  label: No. 1616-D 題山庵雜錄後
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0046_X_002-mulu-2
+    span:
+    - body
+    - 13771
+    - 13771
+  label: No. 1616-E
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0046_X_002-mulu-3
+    span:
+    - body
+    - 14078
+    - 14078
+  label: No. 1616-F
+  type: mulu
+  level: 1
+hash: sha256:1e0d8679bb33b90796d08644d617e2286e6bd76651e62a0953c30ec87ccaf615
